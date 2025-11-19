@@ -1,5 +1,5 @@
 [project]
-name = "oura-mcp-server"
+name = "iflow-mcp_oura-mcp-server"
 version = "0.1.3"
 description = "MCP server for Oura API integration"
 license = {text = "MIT"}
